@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendário | P.E.A.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tela">
+
+    <main class="conteudo calendario">
+      <h1>CALENDÁRIO 2026</h1>
+      <p class="grupo">Fatec ADS Matutino 2º Ciclo</p>
+      <hr>
+
+      <div class="mes-nav">
+        <button type="button" id="mes-ant" aria-label="Mês anterior">&#8249;</button>
+        <h2 id="mes-nome" aria-live="polite"></h2>
+        <button type="button" id="mes-prox" aria-label="Próximo mês">&#8250;</button>
+      </div>
+
+      <div class="semana" aria-hidden="true">
+        <div>Dom</div><div>Seg</div><div>Ter</div><div>Qua</div><div>Qui</div><div>Sex</div><div>Sáb</div>
+      </div>
+      <div class="dias" id="dias"></div>
+    </main>
+
+    <nav class="barra" id="barra" data-ativo="calendario" aria-label="Menu do grupo"></nav>
+
+  </div>
+  <script src="js/menu.js"></script>
+  <script src="js/calendario.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | P.E.A.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="login">
+
+    <section class="login-boasvindas">
+      <svg viewBox="0 0 240 170" fill="none" stroke="#777" stroke-width="3" stroke-linejoin="round" aria-hidden="true">
+        <rect x="30" y="122" width="170" height="30" rx="4"/><path d="M48 122v30M60 122v30"/>
+        <rect x="42" y="88" width="150" height="30" rx="4"/><path d="M60 88v30M72 88v30"/>
+        <rect x="24" y="54" width="170" height="30" rx="4"/><path d="M178 54v30M166 54v30"/>
+        <rect x="48" y="20" width="140" height="30" rx="4"/><path d="M66 20v30M78 20v30"/>
+      </svg>
+      <h1>Bem-Vindo(a)<br>ao<br>P.E.A<br>(Programa de Auxílio Estudantil)</h1>
+    </section>
+
+    <section class="login-painel">
+      <form id="form-login" novalidate>
+        <svg class="avatar" viewBox="0 0 72 72" aria-hidden="true">
+          <circle cx="36" cy="36" r="36" fill="#111"/><circle cx="36" cy="28" r="12" fill="#fff"/>
+          <path d="M12 60c4-14 14-18 24-18s20 4 24 18a36 36 0 0 1-48 0z" fill="#fff"/>
+        </svg>
+        <h2>Login</h2>
+        <input class="campo" type="text" placeholder="Email" aria-label="E-mail" autocomplete="off">
+        <input class="campo" type="password" placeholder="Senha" aria-label="Senha" autocomplete="off">
+        <a class="link-mini" href="#">Esqueci minha senha</a>
+        <span class="ou">Ou</span>
+        <button class="btn-google" type="button" id="btn-google"><b>G</b> Entrar com o Google</button>
+
+        <div class="aceite">
+          <input type="checkbox" id="aceite-termo">
+          <label for="aceite-termo">Li e aceito os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso (abre em outra aba)</a></label>
+        </div>
+        <p class="erro" id="erro-termo" role="alert"></p>
+
+        <button class="btn-confirmar" type="submit">Confirmar</button>
+        <a class="sem-cadastro" href="#">Não tenho Cadastro</a>
+      </form>
+    </section>
+
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>

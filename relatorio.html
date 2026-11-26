@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relatórios | P.E.A.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tela">
+    <main class="conteudo secao relatorio">
+      <h1>RELATÓRIOS</h1>
+      <p class="grupo">Fatec ADS Matutino 2º Ciclo</p>
+      <hr>
+
+     
+      <section class="upload" aria-labelledby="titulo-upload">
+        <h2 id="titulo-upload">Upload de dados da biblioteca (CSV)</h2>
+        <p class="upload-ajuda">Selecione o arquivo CSV (também funciona com planilha do Excel: .xlsx ou .xls).</p>
+
+        <div class="upload-linha">
+          <input class="campo campo-arquivo" type="file" id="arquivo" aria-label="Escolher arquivo CSV ou Excel"
+                 accept=".csv,.xlsx,.xls,text/csv">
+          <button class="btn-acao" type="button" id="btn-processar" disabled>Processar e gerar relatório</button>
+        </div>
+        <p class="erro" id="aviso" role="alert"></p>
+      </section>
+
+
+      <section id="resultado" hidden aria-labelledby="rel-titulo">
+        <h2 id="rel-titulo"></h2>
+        <p class="rel-meta" id="rel-meta"></p>
+
+        <div class="grafico-caixa" id="grafico-caixa">
+          <canvas id="grafico" role="img" aria-label="Gráfico do relatório"></canvas>
+        </div>
+        <p class="rel-nota" id="rel-nota"></p>
+
+        <div class="tabela-rolagem">
+          <table class="tabela" id="tabela"></table>
+        </div>
+
+        <button class="btn-acao" type="button" id="btn-pdf">Gerar PDF</button>
+      </section>
+    </main>
+
+    <nav class="barra" id="barra" data-ativo="relatorios" aria-label="Menu do grupo"></nav>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+
+  <script src="js/menu.js"></script>
+  <script src="js/relatorio.js"></script>
+</body>
+</html>

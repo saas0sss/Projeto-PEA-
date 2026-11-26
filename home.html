@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meus Grupos | P.E.A.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tela">
+
+    <main class="conteudo home">
+      <h1>Meus Grupos</h1>
+
+      <a class="cartao-grupo" href="calendario.html">
+        <div class="cartao-topo">
+          <strong>Fatec ADS Matutino 2º Ciclo</strong>
+          <small>Criado por: <i>Ciclano</i></small>
+        </div>
+        <p>“Grupo dedicado aos estudantes da Fatec Botucatu, curso de Análise e Desenvolvimento de Sistemas Matutino”</p>
+      </a>
+
+      <button class="criar-grupo" type="button" disabled title="Em breve">Criar Grupo +</button>
+
+      <p class="aceite-info"><span id="aceite-data"></span><a href="termos.html">Ler os Termos de Uso</a></p>
+    </main>
+
+    <!-- Barra lateral: na Home só aparecem tema e perfil, como no protótipo -->
+    <nav class="barra" aria-label="Menu">
+      <span></span>
+      <div class="barra-grupo">
+        <button class="icone solto" type="button" title="Trocar tema (em breve)" aria-label="Trocar tema (em breve)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </button>
+        <button class="icone solto" type="button" title="Conta (em breve)" aria-label="Conta (em breve)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zm0 14.2a8 8 0 0 1-6-2.7c.1-2 4-3.1 6-3.1s5.9 1.1 6 3.1a8 8 0 0 1-6 2.7z"/></svg>
+        </button>
+      </div>
+    </nav>
+
+  </div>
+  <script src="js/home.js"></script>
+</body>
+</html>
